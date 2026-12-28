@@ -14,23 +14,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[## 0.8.6 beta
 
-- Se escoge dónde queda lo que se guarda y dónde quedan los temporales.
-- Los enlaces captura:// dicen quién los pide y qué va a pasar.
-- Configuración nueva, con el mismo orden de las otras apps Blacklime.
-- Puede abrirse sola al encender el Mac: lo pregunta una vez.
-- «Borrar todo» también borra lo que quedó en un disco desconectado, cuando vuelve.
-- Más protección para los permisos.
-- La numeración empieza de nuevo: la 0.8.6 es más nueva que la 1.0.
-
-## 1.0 beta
-
-- Primera beta para todos.
+- Primera versión beta para todos.
+- Captura una zona, una ventana, la pantalla o una página entera.
+- Señala, escribe, pixela, pone fondo y copia el texto de la imagen.
+- Graba la pantalla con la voz, con pausa y capítulos.
+- Trae un modo para presentar, con foco, láser y pizarra.
+- Se escoge dónde queda lo que se guarda.
+- En español, inglés y portugués.
 - Avisa cuando hay una versión nueva y se actualiza con su permiso.
 ]]></description>
             <enclosure url="https://github.com/andresjaramilloai/captura/releases/download/v0.8.6/Captura-0.8.6.dmg" length="2881277" type="application/octet-stream" sparkle:edSignature="ZBWDEwAqZb4BmHSlfXC8JvrMFTf0rxHYkAwG8Y4N2X45ykMozjCwaEjQwTStnWeJ29ERPkWAujoF5cTbyV5wBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ShLKQck6mysHtLYP1YbHYP22t7D5XT9mnvdEI72W00t6do2RbhuFZmhiuIE1IlFbp61vbYGAl4nqoF7pgyBwDg==
-length: 1968
+edSignature: JTwABkBDLprs1ilrn27FlVxIP/kWgyFTN+QfXs5vunRSMeReg9c8leG4UsLzVm4t69yJvEsKFJ/nm9l//HV5Ag==
+length: 1825
 -->
